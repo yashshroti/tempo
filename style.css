@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
   margin: 0;
   padding: 0;
@@ -11,7 +11,7 @@ body {
   color: white;
 }
 
-/* NAVBAR */
+/* NAV */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -30,7 +30,7 @@ body {
   text-decoration: none;
 }
 
-/* HERO */
+
 .hero {
   height: 80vh;
   display: flex;
@@ -53,7 +53,7 @@ body {
   margin-bottom: 30px;
 }
 
-/* BUTTON */
+
 .cta-btn {
   background: white;
   color: black;
@@ -96,4 +96,71 @@ body::before {
   to {
     transform: translate(100px, 60px);
   }
+}
+.about {
+  margin-top: 60px;
+  padding: 40px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.about p {
+  opacity: 0.8;
+  font-size: 16px;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.5;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+  background: #0f0f0f;
+  color: white;
+}
+
+.socials {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socials img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: 0.3s;
+  opacity: 0.8;
+}
+
+.socials img:hover {
+  transform: scale(1.2);
+  opacity: 1;
+}.socials img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+
+
+  filter: grayscale(100%) brightness(0.8);
+
+  opacity: 0.7;
+  transition: 0.3s ease;
+}
+
+.socials img:hover {
+  transform: scale(1.2);
+
+  
+  filter: grayscale(0%) brightness(1);
+  opacity: 1;
 }
