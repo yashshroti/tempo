@@ -28,10 +28,15 @@ gsap.from(".subtitle", {
   delay: 0.6
 });
 
-gsap.from(".cta-btn", {
-  scale: 0.8,
-  opacity: 0,
-  duration: 1,
-  delay: 0.8,
-  ease: "back.out(1.7)"
+gsap.set(".cta-btn", {
+    opacity: 0,
+    scale: 0.9
+});
+
+gsap.to(".cta-btn", {
+    opacity: 1,
+    scale: 1,
+    duration: 0.8,
+    delay: 0.8,
+    ease: "power3.out"
 });
